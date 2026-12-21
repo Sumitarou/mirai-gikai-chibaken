@@ -43,9 +43,7 @@ export const metadata: Metadata = {
   description: siteConfig.siteDescription,
   keywords: [...siteConfig.keywords],
   icons: {
-    icon: isDev
-      ? "/icons/pwa/icon_dev_192_v3.png"
-      : "/icons/pwa/icon.svg",
+    icon: isDev ? "/icons/pwa/icon.svg" : "/icons/pwa/icon.svg",
     apple: "/icons/pwa/icon.svg",
   },
   manifest: "/manifest.json",

@@ -82,8 +82,7 @@ export const siteConfig = {
   sourceCodeUrl: "https://github.com/Sumitarou/mirai-gikai-chibaken" as string,
   externalLinks: {
     /** ★ 誤り報告フォーム（本家のフォームを流用せず、自前のものを用意すること） */
-    report:
-      "https://github.com/Sumitarou/mirai-gikai-chibaken/issues",
+    report: "https://github.com/Sumitarou/mirai-gikai-chibaken/issues",
     /** サービス説明記事（note 等）。空文字列なら関連リンクを表示しない */
     aboutNote: "",
     /**
