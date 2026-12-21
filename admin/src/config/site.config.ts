@@ -17,7 +17,8 @@ export const siteConfig = {
   /** 住民の呼称（例: "市民" / "県民" / "区民" / "町民"）。AIプロンプトから参照する */
   residentTerm: "県民",
   councilBaseUrl: "https://www.pref.chiba.lg.jp/gikai/",
-  councilBillsDetailUrl: "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/gian.html",
+  councilBillsDetailUrl:
+    "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/gian.html",
   /**
    * 会派名の例。AI情報収集のプロンプトで、会派名の表記ゆれを吸収するために使う。
    * fork 先の議会で実際に使われている会派名を列挙すること。

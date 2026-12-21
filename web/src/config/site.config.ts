@@ -60,7 +60,8 @@ export const siteConfig = {
   ],
   councilBaseUrl: "https://www.pref.chiba.lg.jp/gikai/",
   /** 議案・議決結果の一覧ページ */
-  councilBillsDetailUrl: "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/gian.html",
+  councilBillsDetailUrl:
+    "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/gian.html",
   twitterHashtag: "みらい議会千葉県", // # なし
   /**
    * ★ このサイト自身のソースコード公開先リポジトリ URL
