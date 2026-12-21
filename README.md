@@ -260,3 +260,10 @@ WHERE email = '<1で作成したユーザーのemail>';
 
 [AGPL-3.0](LICENSE)。fork 版をネットワーク経由で提供する場合は、改変後のソースコードを
 利用者が入手できる状態にする義務があります（第13条）。詳細は [FORK_GUIDELINES.md](FORK_GUIDELINES.md) を参照してください。
+
+### 画像クレジット
+
+トップページの千葉県市町村地図（`web/public/img/chiba-municipalities-map.svg`）は、
+Wikimedia Commons「[千葉県地域区分図.svg](https://commons.wikimedia.org/wiki/File:%E5%8D%83%E8%91%89%E7%9C%8C%E5%9C%B0%E5%9F%9F%E5%8C%BA%E5%88%86%E5%9B%B3.svg)」
+（作者: Lincun、国土交通省 国土数値情報（行政区域）を使用）を無改変で使用しています。
+ライセンスは [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja)（GFDLとのデュアルライセンス）です。
