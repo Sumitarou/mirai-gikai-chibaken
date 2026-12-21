@@ -40,7 +40,7 @@ jobs:
       - name: Supabase db push
         run: |
           supabase db push --include-all --remote --yes
-          supabase config push
+          # Auth設定はローカル向けconfig.tomlを本番へ反映しないよう、ダッシュボードで手動管理する
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
 
