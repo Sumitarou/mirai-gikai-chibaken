@@ -82,7 +82,7 @@ export const siteConfig = {
   sourceCodeUrl: "https://github.com/Sumitarou/mirai-gikai-chibaken" as string,
   externalLinks: {
     /** ★ 誤り報告フォーム（本家のフォームを流用せず、自前のものを用意すること） */
-    report: "",
+    report: "https://github.com/Sumitarou/mirai-gikai-chibaken/issues",
     /** サービス説明記事（note 等）。空文字列なら関連リンクを表示しない */
     aboutNote: "",
     /**
@@ -114,9 +114,10 @@ export const siteConfig = {
    */
   operator: {
     /** 運営者名（個人名・団体名） */
-    name: "運営者名" as string,
+    name: "スミタロー" as string,
     /** 問い合わせ先 URL（SNS アカウント・フォーム等） */
-    contactUrl: "https://example.com/contact" as string,
+    contactUrl:
+      "https://github.com/Sumitarou/mirai-gikai-chibaken/issues" as string,
     /** 利用規約の準拠法・管轄裁判所（第一審の専属的合意管轄） */
     jurisdiction: "東京地方裁判所" as string,
     /**
@@ -128,7 +129,8 @@ export const siteConfig = {
      * 例: "運営者はサンプル市議会議員（◯◯会派）です。"
      *     "運営者は特定の政党・会派・候補者と関係のない個人です。"
      */
-    disclosure: "" as string,
+    disclosure:
+      "運営者はチームみらいのエリアサポーターとして活動する個人です。政党公式のサイトではありません。" as string,
   },
   /**
    * 機能の有効/無効設定（調査結果に合わせてパーツ単位でオン/オフを切り替えられます）
