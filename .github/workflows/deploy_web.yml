@@ -40,7 +40,7 @@ jobs:
       - name: Supabase db push
         run: |
           supabase db push --include-all --remote --yes
-          supabase config push
+          supabase config push --yes
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
 
