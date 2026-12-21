@@ -1,0 +1,15 @@
+<svg width="804" height="1340" viewBox="0 0 804 1340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="千葉県議会イメージ">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C4DEEE"/><stop offset="1" stop-color="#EEF7FB"/></linearGradient></defs>
+  <rect width="804" height="1340" fill="url(#g)"/>
+  <circle cx="90" cy="60" r="330" fill="#FFFFFF" opacity="0.35"/>
+  <circle cx="720" cy="410" r="290" fill="#FFFFFF" opacity="0.3"/>
+  <circle cx="440" cy="1080" r="320" fill="#A8CDE2" opacity="0.45"/>
+  <circle cx="402" cy="470" r="120" fill="#4F6D8C"/>
+  <circle cx="402" cy="442" r="41" fill="#FFFFFF"/>
+  <path d="M327 492c25-20 50-20 75 0s50 20 75 0" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <path d="M327 518c25-20 50-20 75 0s50 20 75 0" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <path d="M327 544c25-20 50-20 75 0s50 20 75 0" stroke="#A8CDE2" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <path d="M-20 1040c140-55 280 55 420 0s280 55 424 0" stroke="#4F6D8C" stroke-width="16" fill="none" opacity="0.55"/>
+  <path d="M-20 1090c140-55 280 55 420 0s280 55 424 0" stroke="#78A5C3" stroke-width="14" fill="none" opacity="0.55"/>
+  <path d="M-20 1140c140-55 280 55 420 0s280 55 424 0" stroke="#FFFFFF" stroke-width="12" fill="none" opacity="0.7"/>
+</svg>
