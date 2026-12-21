@@ -38,9 +38,9 @@ let cachedLogoDataUrl: string | null = null;
 async function loadLogo(): Promise<string | null> {
   if (cachedLogoDataUrl) return cachedLogoDataUrl;
   try {
-    const logoPath = join(process.cwd(), "public/img/ogp-logo.png");
+    const logoPath = join(process.cwd(), "public/img/ogp-logo.svg");
     const buf = await readFile(logoPath);
-    cachedLogoDataUrl = `data:image/png;base64,${buf.toString("base64")}`;
+    cachedLogoDataUrl = `data:image/svg+xml;base64,${buf.toString("base64")}`;
     return cachedLogoDataUrl;
   } catch {
     return null;

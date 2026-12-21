@@ -31,7 +31,7 @@ const zenMaruGothic = Zen_Maru_Gothic({
 
 const isDev = process.env.NODE_ENV === "development";
 const ogImage = {
-  url: "/ogp.jpg",
+  url: "/ogp.svg",
   width: 1200,
   height: 630,
   alt: `${siteConfig.siteName}のOGPイメージ`,
@@ -43,10 +43,8 @@ export const metadata: Metadata = {
   description: siteConfig.siteDescription,
   keywords: [...siteConfig.keywords],
   icons: {
-    icon: isDev
-      ? "/icons/pwa/icon_dev_192_v3.png"
-      : "/icons/pwa/icon_android_192.png",
-    apple: "/icons/pwa/icon_ios.png",
+    icon: isDev ? "/icons/pwa/icon.svg" : "/icons/pwa/icon.svg",
+    apple: "/icons/pwa/icon.svg",
   },
   manifest: "/manifest.json",
   openGraph: {

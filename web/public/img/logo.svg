@@ -1,16 +1,11 @@
 <!--
-  サイトロゴ（プレースホルダー）
-
-  ★ fork 時は必ず独自のロゴに差し替えてください。
-     チームみらいのロゴを使用することはできません。
-  @see FORK_GUIDELINES.md 2. ロゴの変更
+  サイトロゴ（みらい議会＠千葉県）
+  抽象的な円（太陽）と波を組み合わせた独自ロゴ。
+  千葉県の公式ロゴ・県章等は使用していません。
 -->
-<svg width="42" height="36" viewBox="0 0 42 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ロゴ">
-  <rect x="1" y="1" width="40" height="34" rx="7" fill="#4F6D8C"/>
-  <path d="M21 7.5 32.5 14H9.5L21 7.5Z" fill="#FFFFFF"/>
-  <rect x="9.5" y="16" width="23" height="2.2" rx="1.1" fill="#FFFFFF"/>
-  <rect x="12" y="20" width="2.6" height="7" rx="1.3" fill="#FFFFFF"/>
-  <rect x="19.7" y="20" width="2.6" height="7" rx="1.3" fill="#FFFFFF"/>
-  <rect x="27.4" y="20" width="2.6" height="7" rx="1.3" fill="#FFFFFF"/>
-  <rect x="9.5" y="28.3" width="23" height="2.2" rx="1.1" fill="#FFFFFF"/>
+<svg width="42" height="36" viewBox="0 0 42 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="みらい議会＠千葉県 ロゴ">
+  <rect x="1" y="1" width="40" height="34" rx="9" fill="#4F6D8C"/>
+  <circle cx="21" cy="13.5" r="5.2" fill="#FFFFFF"/>
+  <path d="M8 22.5c3.2-2.6 6.5-2.6 9.7 0s6.5 2.6 9.7 0 4.8-2.2 6.6-.8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+  <path d="M8 28c3.2-2.6 6.5-2.6 9.7 0s6.5 2.6 9.7 0 4.8-2.2 6.6-.8" stroke="#A8CDE2" stroke-width="2.4" stroke-linecap="round" fill="none"/>
 </svg>
