@@ -16,6 +16,7 @@ interface DifficultySelectorProps {
   labelStyle?: CSSProperties;
   scrollToTop?: boolean;
   maintainScrollFromBottom?: boolean;
+  hideLabelOnMobile?: boolean;
 }
 
 export function DifficultySelector({
@@ -24,6 +25,7 @@ export function DifficultySelector({
   labelStyle,
   scrollToTop,
   maintainScrollFromBottom,
+  hideLabelOnMobile,
 }: DifficultySelectorProps) {
   const [selectedLevel, setSelectedLevel] =
     useState<DifficultyLevelEnum>(currentLevel);
@@ -71,7 +73,12 @@ export function DifficultySelector({
 
   return (
     <div className="flex items-center gap-2">
-      <span className="text-sm font-bold" style={labelStyle}>
+      <span
+        className={`text-sm font-bold whitespace-nowrap ${
+          hideLabelOnMobile ? "hidden sm:inline" : ""
+        }`}
+        style={labelStyle}
+      >
         {label != null ? (
           label
         ) : (

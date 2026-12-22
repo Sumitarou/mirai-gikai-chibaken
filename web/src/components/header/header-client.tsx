@@ -52,7 +52,7 @@ export function HeaderClient({ difficultyLevel, sessions }: HeaderClientProps) {
                 className={
                   isArchiveLayout
                     ? "text-sm sm:text-base font-bold whitespace-nowrap"
-                    : "text-xl font-bold"
+                    : "text-base sm:text-xl font-bold whitespace-nowrap"
                 }
               >
                 {siteConfig.siteName}
@@ -68,7 +68,10 @@ export function HeaderClient({ difficultyLevel, sessions }: HeaderClientProps) {
             aria-label="補助ナビゲーション"
           >
             {showDifficultySelector && (
-              <DifficultySelector currentLevel={difficultyLevel} />
+              <DifficultySelector
+                currentLevel={difficultyLevel}
+                hideLabelOnMobile
+              />
             )}
             {showInterviewActions && <InterviewHeaderActions />}
             {siteConfig.features.search && (
