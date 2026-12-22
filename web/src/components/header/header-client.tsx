@@ -52,7 +52,7 @@ export function HeaderClient({ difficultyLevel, sessions }: HeaderClientProps) {
                 className={
                   isArchiveLayout
                     ? "text-sm sm:text-base font-bold whitespace-nowrap"
-                    : "text-base sm:text-xl font-bold whitespace-nowrap"
+                    : "text-sm sm:text-xl font-bold whitespace-nowrap"
                 }
               >
                 {siteConfig.siteName}
@@ -64,13 +64,13 @@ export function HeaderClient({ difficultyLevel, sessions }: HeaderClientProps) {
 
           {/* Navigation */}
           <nav
-            className="flex items-center space-x-2"
+            className="flex items-center space-x-1 sm:space-x-2"
             aria-label="補助ナビゲーション"
           >
             {showDifficultySelector && (
               <DifficultySelector
                 currentLevel={difficultyLevel}
-                hideLabelOnMobile
+                compactLabelOnMobile
               />
             )}
             {showInterviewActions && <InterviewHeaderActions />}
@@ -78,7 +78,7 @@ export function HeaderClient({ difficultyLevel, sessions }: HeaderClientProps) {
               <Link
                 href={routes.search() as Route}
                 aria-label="検索"
-                className="p-2 text-mirai-text-muted hover:text-mirai-text transition-colors"
+                className="p-1.5 sm:p-2 text-mirai-text-muted hover:text-mirai-text transition-colors"
               >
                 <Search className="size-5" />
               </Link>
