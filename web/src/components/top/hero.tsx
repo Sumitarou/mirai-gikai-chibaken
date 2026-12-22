@@ -4,20 +4,20 @@ import { siteConfig } from "@/config/site.config";
 
 export function Hero() {
   return (
-    <div className="relative w-full h-[40vh] min-h-[300px] md:h-[35vh] bg-gradient-to-b from-[#C4DEEE] to-[#EEF7FB] overflow-hidden">
-      <Container className="relative h-full flex items-center">
-        <p className="font-bold text-xl md:text-2xl leading-relaxed max-w-[60%]">
+    <div className="relative w-full h-[280px] md:h-[35vh] md:min-h-[300px] bg-gradient-to-b from-[#C4DEEE] to-[#EEF7FB] overflow-hidden">
+      <Container className="relative h-full flex items-center gap-3 md:gap-0">
+        <p className="font-bold text-lg leading-snug md:text-2xl md:leading-relaxed flex-1 min-w-0 md:max-w-[60%]">
           いま{siteConfig.councilName}で議論されていること <br />
           やさしい言葉で説明します
         </p>
-        <div className="absolute right-4 top-1/2 -translate-y-1/2 h-[92%] aspect-[620/872]">
+        <div className="relative shrink-0 w-[34%] max-w-[140px] aspect-[620/872] md:absolute md:right-4 md:top-1/2 md:-translate-y-1/2 md:h-[92%] md:w-auto md:max-w-none">
           <Image
             src="/img/chiba-municipalities-map.svg"
             alt="千葉県の市町村地図"
             fill
             priority
             className="object-contain"
-            sizes="40vw"
+            sizes="(max-width: 767px) 34vw, 40vw"
           />
         </div>
       </Container>
